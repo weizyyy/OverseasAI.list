@@ -2,7 +2,7 @@
 # AUTHOR: aggregated by request
 # REPO: git@github.com:viewer12/OverseasAI.list.git
 # SOURCE: https://github.com/blackmatrix7/ios_rule_script (rule/Surge)
-# INCLUDED-CORE: OpenAI, Claude, Anthropic, Gemini, BardAI, Copilot, Civitai, Stripe
+# INCLUDED-CORE: OpenAI, Claude, Anthropic, Gemini, BardAI, Copilot, Civitai
 # INCLUDED-UPSTREAM-EXTRA: see README
 # INCLUDED-CUSTOM: see README
 # UPDATED: 2026-11-18 09:25:09
@@ -76,7 +76,6 @@ DOMAIN,odc.officeapps.live.com
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
-DOMAIN,pay.google.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-openaicom-storage.azureedge.net
@@ -136,7 +135,6 @@ DOMAIN-SUFFIX,blackforestlabs.ai
 DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,braintree-api.com
 DOMAIN-SUFFIX,braintreegateway.com
-DOMAIN-SUFFIX,braintreepayments.com
 DOMAIN-SUFFIX,braintrust.dev
 DOMAIN-SUFFIX,brightdata.com
 DOMAIN-SUFFIX,browserbase.com
@@ -302,7 +300,6 @@ DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,lemonsqueezy.com
 DOMAIN-SUFFIX,leonardo.ai
 DOMAIN-SUFFIX,lindy.ai
-DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,liquid.ai
 DOMAIN-SUFFIX,litellm.ai
 DOMAIN-SUFFIX,llamaindex.ai
@@ -365,10 +362,6 @@ DOMAIN-SUFFIX,openspec.dev
 DOMAIN-SUFFIX,opncd.ai
 DOMAIN-SUFFIX,otter.ai
 DOMAIN-SUFFIX,paddle.com
-DOMAIN-SUFFIX,payments.google.com
-DOMAIN-SUFFIX,paypal.com
-DOMAIN-SUFFIX,paypal.me
-DOMAIN-SUFFIX,paypalobjects.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,phind.com
@@ -431,7 +424,6 @@ DOMAIN-SUFFIX,speechify.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stitch.withgoogle.com
-DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stytch.com
 DOMAIN-SUFFIX,sudowrite.com
 DOMAIN-SUFFIX,suno.ai
@@ -495,8 +487,6 @@ DOMAIN-KEYWORD,generativeai
 DOMAIN-KEYWORD,generativelanguage
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,openaicom-api
-DOMAIN-KEYWORD,paypal
-DOMAIN-KEYWORD,stripe
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-ASN,14061,no-resolve
